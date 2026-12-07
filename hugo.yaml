@@ -1,0 +1,83 @@
+baseURL: "https://opentaikai.github.io/stemma-web/"
+title: "Stemma Flow"
+
+enableRobotsTXT: true
+
+module:
+  hugoVersion:
+    extended: true
+    min: "0.146.0"
+  imports:
+    - path: github.com/imfing/hextra
+
+markup:
+  highlight:
+    noClasses: false
+  goldmark:
+    renderer:
+      unsafe: true
+
+menu:
+  main:
+    - identifier: download
+      name: Download
+      pageRef: /download
+      weight: 1
+    - identifier: docs
+      name: Docs
+      pageRef: /docs
+      weight: 2
+    - identifier: contact
+      name: Contact
+      pageRef: /contact
+      weight: 3
+    - name: Search
+      weight: 4
+      params:
+        type: search
+    - name: GitHub
+      weight: 5
+      url: "https://github.com/opentaikai/stemma-flow"
+      params:
+        icon: github
+
+params:
+  description: "A local-first desktop genealogy application for large family trees."
+
+  navbar:
+    displayTitle: true
+    displayLogo: true
+    logo:
+      path: images/logo.svg
+      dark: images/logo-dark.svg
+      width: 24
+      height: 24
+    width: wide
+
+  theme:
+    default: system
+    displayToggle: true
+
+  footer:
+    enable: true
+    displayCopyright: true
+    displayPoweredBy: true
+    width: normal
+
+  search:
+    enable: true
+    type: flexsearch
+    flexsearch:
+      index: content
+      tokenize: forward
+
+  highlight:
+    copy:
+      enable: true
+      display: hover
+
+  imageZoom:
+    enable: true
+
+  page:
+    width: normal

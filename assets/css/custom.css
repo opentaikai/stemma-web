@@ -1,0 +1,7 @@
+/* Increase top navigation menu links one step up from text-sm (0.875rem) to text-base (1rem) */
+.hextra-nav-container nav > a[class*="hx:text-sm"],
+.hextra-nav-container nav .hextra-nav-menu-toggle,
+.hextra-nav-container nav .hextra-nav-menu-items {
+  font-size: 1rem;
+  line-height: 1.5rem;
+}
