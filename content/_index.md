@@ -5,7 +5,7 @@ layout: hextra-home
 
 {{< hextra/hero-badge link="download" >}}
   <div class="hx:w-2 hx:h-2 hx:rounded-full hx:bg-primary-400"></div>
-  <span>v0.3.0 · Apache 2.0 · Offline-first</span>
+  <span>v0.5.0 · Apache 2.0 · Offline-first</span>
   {{< icon name="arrow-circle-right" attributes="height=14" >}}
 {{< /hextra/hero-badge >}}
 
@@ -22,7 +22,7 @@ layout: hextra-home
 </div>
 
 <div class="hx:mb-12 hx:flex hx:flex-wrap hx:items-center hx:gap-4">
-  {{< hextra/hero-button text="Download v0.3.0" link="download" >}}
+  {{< hextra/hero-button text="Download v0.5.0" link="download" >}}
   <a href="docs/" class="not-prose hx:font-medium hx:px-6 hx:py-3 hx:rounded-full hx:border hx:border-gray-300 hx:dark:border-neutral-700 hx:text-gray-800 hx:dark:text-gray-200 hx:hover:border-gray-400 hx:dark:hover:border-neutral-500 hx:transition-all">
     Read Documentation
   </a>
