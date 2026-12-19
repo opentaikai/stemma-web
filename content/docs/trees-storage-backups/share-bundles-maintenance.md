@@ -74,4 +74,4 @@ Database maintenance works on SQLite storage and record integrity. DataClean and
 ## Next steps
 
 - Return to [2. Trees, Storage & Backups](/docs/trees-storage-backups/).
-- Continue to [3. Interactive Graph & Navigation](/docs/) once that chapter is available.
+- Continue to [3. Interactive Graph & Navigation](/docs/interactive-graph/).

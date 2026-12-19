@@ -22,18 +22,18 @@ These guides explain how to install Stemma Flow, create and manage trees, and ke
 - [2.3 Creating & Restoring Backups](/docs/trees-storage-backups/backups/)
 - [2.4 Share Bundles & Database Maintenance](/docs/trees-storage-backups/share-bundles-maintenance/)
 
-### 3. Interactive Graph & Navigation *(planned)*
-- 3.1 Graph View Modes (All, Pedigree, Family, Descendants)
-- 3.2 Canvas Controls (Pan, Zoom, Selection & Inspector)
-- 3.3 Bookmarks & Forward/Back Navigation History
-- 3.4 Keyboard Shortcuts & Mouse Interactions
+### 3. [Interactive Graph & Navigation](/docs/interactive-graph/)
+- [3.1 Graph View Modes (All, Pedigree, Family, Descendants)](/docs/interactive-graph/modes/)
+- [3.2 Canvas Controls (Pan, Zoom, Selection & Inspector)](/docs/interactive-graph/canvas-controls/)
+- [3.3 Bookmarks & Forward/Back Navigation History](/docs/interactive-graph/bookmarks-navigation/)
+- [3.4 Keyboard Shortcuts & Mouse Interactions](/docs/interactive-graph/shortcuts/)
 
-### 4. People, Families & Research *(planned)*
-- 4.1 Person Inspector: Profile, Alternate Names & Vital Facts
-- 4.2 Couples, Parents, Children & Associations
-- 4.3 Facts, Events, Witnesses & Fact Types
-- 4.4 Sources, Citations, Repositories & Reusable Citation Links
-- 4.5 Media Library, Notes, Research Tasks, Groups & Labels
+### 4. [People, Families & Research](/docs/people-families-research/)
+- [4.1 Person Inspector: Profile, Alternate Names & Vital Facts](/docs/people-families-research/person-inspector/)
+- [4.2 Couples, Parents, Children & Associations](/docs/people-families-research/relationships/)
+- [4.3 Facts, Events, Witnesses & Fact Types](/docs/people-families-research/facts-events-witnesses/)
+- [4.4 Sources, Citations, Repositories & Reusable Citation Links](/docs/people-families-research/sources-citations-repositories/)
+- [4.5 Media Library, Notes, Research Tasks, Groups & Labels](/docs/people-families-research/media-notes-tasks-groups-labels/)
 
 ### 5. Places, Maps & Gazetteers *(planned)*
 - 5.1 Shared Place Records
