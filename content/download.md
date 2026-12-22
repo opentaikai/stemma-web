@@ -5,7 +5,7 @@ sidebar:
   exclude: true
 ---
 
-Download a prebuilt desktop binary for **Stemma Flow v0.5.0** from [GitHub Releases](https://github.com/opentaikai/stemma-flow/releases), or build directly from source.
+Download a prebuilt desktop binary for **Stemma Flow v0.6.0** from [GitHub Releases](https://github.com/opentaikai/stemma-flow/releases), or build directly from source.
 
 ## Prebuilt Binaries
 
