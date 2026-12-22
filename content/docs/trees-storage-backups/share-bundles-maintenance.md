@@ -29,7 +29,7 @@ A share bundle contains the complete tree, including private and living people. 
 - `share-manifest.toml` — format/version metadata, the audit inclusion choice, and media entries. It does not contain your original source paths.
 - `README.txt` — a short explanation of how to open the bundled database and keep the media folder beside it.
 
-Missing media files are represented as placeholder paths under `missing/` in the bundle database and are marked as missing in the manifest. The bundled database remains usable, and the missing files stay visible as missing in the Media tab.
+Missing media files are represented as placeholder paths under `missing/` in the bundle database and are marked as missing in the manifest. The bundled database remains usable, and the missing files stay visible as missing in the Media view.
 
 ### Audit history in share bundles
 

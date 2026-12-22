@@ -5,11 +5,11 @@ weight: 4
 toc: true
 ---
 
-Sources describe where information came from; citations link a source to a specific event or fact with a page and quality assessments. Repositories describe where a source is held.
+Sources describe where information came from; citations link a source to a specific event or fact with a page and quality assessments. Repositories describe where a source is held. **Sources**, **Citations**, and **Repositories** all open as reference drawers from the **More** menu while the graph stays mounted.
 
 ## Sources
 
-The **Sources** tab has a filterable source list showing citation counts, and an editor beside it. Click **+ New Source** to create one or select an existing source.
+The **Sources** drawer (**More → Sources**) has a filterable source list showing citation counts, and an editor beside it. Click **+ New Source** to create one or select an existing source.
 
 Each source uses either **Free-form** text or one of five built-in **Template** styles:
 
@@ -32,7 +32,7 @@ From the source editor you can also:
 
 ## Citations
 
-The **Citations** card in the Person Inspector attaches sources to events and facts.
+The **Citations** card in the Person Inspector attaches sources to events and facts. When no sources exist yet, the card offers an **Open Sources** button that takes you to the Sources drawer.
 
 To add a citation:
 
@@ -58,11 +58,21 @@ A citation can be linked to several events instead of being duplicated. In the i
 - Each citation has **Notes** and **Tasks** buttons.
 - Click **Save citations** after editing page, date, or quality fields.
 
+### Citations view
+
+The **Citations** drawer (**More → Citations**) lists every canonical citation in the tree. A citation that is reused by several events appears once, with all uses shown in the detail pane.
+
+- Filter with the text box (source title, page, date, data text, quality ratings, usage event labels, dates, places, and owner names), the source chooser, and **Show private**.
+- The sortable table shows **Source**, **Owner**, **Page**, **Date**, and **Quality** columns. Unlinked citations appear as unlinked, and private citations are marked.
+- Click a row to open the detail pane. The source link opens the Sources drawer, usage events open the event editor, and owner links open the person or family. The pane also shows imported media type and data text when present.
+- Edit **Page**, **Citation date**, **Source**, **Information**, **Evidence**, and **Certainty** in the detail pane and click **Save citations** to update every use. **Notes…** and **Tasks…** open the shared dialogs for the citation.
+- Adding, attaching, reusing, detaching, and deleting citations remain in the inspector's Citations card.
+
 Citations and their metadata round-trip through GEDCOM.
 
 ## Repositories
 
-The **Repositories** tab is a filterable, sortable grid with **Name**, **Type**, **Address**, **Sources** count, and row actions. Click **+ New Repository** or select a repository to edit it.
+The **Repositories** drawer (**More → Repositories**) is a filterable, sortable grid with **Name**, **Type**, **Address**, **Sources** count, and row actions. Click **+ New Repository** or select a repository to edit it.
 
 The editor stores:
 

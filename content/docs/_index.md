@@ -23,7 +23,7 @@ These guides explain how to install Stemma Flow, create and manage trees, and ke
 - [2.4 Share Bundles & Database Maintenance](/docs/trees-storage-backups/share-bundles-maintenance/)
 
 ### 3. [Interactive Graph & Navigation](/docs/interactive-graph/)
-- [3.1 Graph View Modes (All, Pedigree, Family, Descendants)](/docs/interactive-graph/modes/)
+- [3.1 Graph View Modes (Focus, All, Pedigree, Family, Descendants)](/docs/interactive-graph/modes/)
 - [3.2 Canvas Controls (Pan, Zoom, Selection & Inspector)](/docs/interactive-graph/canvas-controls/)
 - [3.3 Bookmarks & Forward/Back Navigation History](/docs/interactive-graph/bookmarks-navigation/)
 - [3.4 Keyboard Shortcuts & Mouse Interactions](/docs/interactive-graph/shortcuts/)
@@ -58,7 +58,7 @@ These guides explain how to install Stemma Flow, create and manage trees, and ke
 - 8.1 Living & Private People Filtering
 - 8.2 Per-Tree Audit Mode, Draft Snapshots & Conflict Checks
 - 8.3 Exporting Change History (HTML, PDF, CSV)
-- 8.4 Appearance, Font Scaling & Languages (English / German)
+- 8.4 Appearance, Font Scaling & Languages (Seven Interface Languages)
 
 ### 9. Troubleshooting & Developer Reference *(planned)*
 - 9.1 Linux Display Backends (`X11` / `Wayland`) & File Dialog Portals

@@ -48,7 +48,7 @@ Then:
 - **Media extraction:** Media files are extracted next to the restored database into a folder named `<restored-db-stem>_media/`. Paths inside the restored database are rewritten relative to that folder, so the restored tree stays portable.
 - **Validation:** The archive manifest and format are checked, the database is opened and migrated if necessary, and SQLite's `quick_check` must pass before the restored tree is accepted.
 - **Rejected archives:** Malformed archives, backups with a newer format or schema version than the app supports, and archives containing unsafe media paths are rejected.
-- **Missing media:** Media that was already missing when the backup was created keep their original stored paths and remain visible as missing in the Media tab.
+- **Missing media:** Media that was already missing when the backup was created keep their original stored paths and remain visible as missing in the Media view.
 - **Cleanup on failure:** If restore fails partway through, any partially written database or media folder is removed.
 
 ## Recommendations
