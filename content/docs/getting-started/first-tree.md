@@ -31,18 +31,18 @@ Databases you open or import are remembered as recent trees:
 
 1. Click **+ Create New Family Tree** on the welcome dashboard. You can also choose **File → New Family Tree…**.
 2. Choose where to save the database and give it a `.db` or `.sqlite` filename, for example `family_tree.db`. The suggested location is your Documents folder.
-3. Click **Create**. Stemma Flow creates the database with the current schema and opens the empty Graph View immediately.
+3. Click **Create**. Stemma Flow creates the database with the current schema and opens the empty Graph view in Focus mode immediately.
 
 If the native save dialog does not appear on Linux, use the in-app path field in the dialog and click **Create**. The two dialogs work the same way.
 
 Once the tree is open, you can start in either of two ways:
 
-- Switch to the **People** tab and click **+ Add Independent Person** to create your first person. A new person starts as an unnamed draft and can be filled in with names, facts, and family links.
+- Switch to the **People** view and click **+ Add Independent Person** to create your first person. A new person starts as an unnamed draft and can be filled in with names, facts, and family links.
 - Choose **File → Import GEDCOM…** to populate the tree from an existing GEDCOM file. See [1.4 Importing & Exporting GEDCOM 5.5.1 Files](/docs/getting-started/gedcom/).
 
 ## The active tree and File menu
 
-While a tree is open, the menu bar shows **Active Tree: `<filename>`** on the right. The **File** menu contains the main tree commands:
+While a tree is open, the status bar shows **Active Tree: `<filename>`** on the right. The **File** menu contains the main tree commands:
 
 - **New Family Tree…** — create another new tree.
 - **Open Tree…** — open an existing database.
@@ -53,6 +53,8 @@ While a tree is open, the menu bar shows **Active Tree: `<filename>`** on the ri
 - **Close Tree** — close the active database and return to the welcome dashboard. Your data stays saved on disk.
 - **Settings…** — open appearance, language, and place/map settings.
 - **Quit** — exit Stemma Flow.
+
+The **Help** menu offers **About Stemma Flow…** and **Report a Bug…**.
 
 ## Opening an existing tree
 

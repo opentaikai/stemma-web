@@ -47,6 +47,13 @@ Preferences that are shared across every tree are stored in `config.toml` in you
 
 Global settings include the theme, font size, interface language, place-name order, online lookup and map tile switches, People table columns, saved advanced searches, print profiles, preferred report format, and researcher name used in audit entries.
 
+<figure class="hx:my-6 hx:rounded-2xl hx:overflow-hidden hx:border hx:border-gray-200 hx:dark:border-neutral-800 hx:bg-white hx:dark:bg-neutral-900 hx:shadow-sm">
+  <img src="/images/screenshots/settings.png" alt="Stemma Flow Settings dialog showing Appearance and Places options" class="hx:w-full hx:h-auto hx:block" />
+  <figcaption class="hx:px-5 hx:py-3 hx:text-sm hx:text-gray-600 hx:dark:text-gray-400 hx:border-t hx:border-gray-200 hx:dark:border-neutral-800">
+    <strong>Settings</strong> — Theme, font size (20 pt by default), language, and opt-in online place and map options are stored in <code>config.toml</code>.
+  </figcaption>
+</figure>
+
 Settings are written safely through a temporary file. If `config.toml` becomes corrupt or contains invalid text, Stemma Flow renames it to `config.toml.corrupt-<timestamp>`, restores default settings, and reports the backup path in the status bar. If the file cannot be read or written, the app falls back to default settings in memory and shows a message instead of crashing.
 
 ## Recent trees
